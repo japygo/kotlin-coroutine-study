@@ -12,6 +12,7 @@ repositories {
 dependencies {
     // 코루틴 라이브러리
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
 }
 
 tasks.test {
