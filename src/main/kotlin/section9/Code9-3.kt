@@ -1,0 +1,18 @@
+package section9
+
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+
+fun main() = runBlocking<Unit> {
+    val startTime = System.currentTimeMillis()
+    delayAndPrintHelloWorld()
+    delayAndPrintHelloWorld()
+    println(getElapsedTime(startTime))
+}
+
+private suspend fun delayAndPrintHelloWorld() {
+    delay(1000L)
+    println("Hello World")
+}
+
+private fun getElapsedTime(startTime: Long): String = "지난 시간: ${System.currentTimeMillis() - startTime}ms"
